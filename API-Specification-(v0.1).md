@@ -1,3 +1,31 @@
+
+
+<!-- toc -->
+
+- [Events](#events)
+  * [JSON Format](#json-format)
+  * [Type of Events](#type-of-events)
+    + [Event: `SEND_MESSAGE`](#event-send_message)
+    + [Event: `MESSAGE_RECEIVED`](#event-message_received)
+    + [Event: `ACTOR_UPDATED`](#event-actor_updated)
+    + [Event: `ACTOR_CREATED`](#event-actor_created)
+    + [Event: `POOL_ADD`](#event-pool_add)
+    + [Event: `DUMP_LOG` ↩](#event-dump_log-%E2%86%A9)
+    + [Event: `ACTOR_REPLACED` ↩](#event-actor_replaced-%E2%86%A9)
+    + [Event: `ADD_BREAKPOINT` ↩](#event-add_breakpoint-%E2%86%A9)
+    + [Event: `REMOVE_BREAKPOINT` ↩](#event-remove_breakpoint-%E2%86%A9)
+- [Commands](#commands)
+  * [JSON Format](#json-format-1)
+  * [Type of Commands](#type-of-commands)
+    + [Command: `dump_log`](#command-dump_log)
+    + [Command: `rollback`](#command-rollback)
+    + [Command: `add_breakpoint`](#command-add_breakpoint)
+    + [Command: `remove_filter`](#command-remove_filter)
+    + [Command: `export_filters`](#command-export_filters)
+    + [Command: `select`](#command-select)
+
+<!-- tocstop -->
+
 # Events
 
 Events are reported from the host to the UI. They also include responses
