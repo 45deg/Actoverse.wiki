@@ -26,6 +26,10 @@
 
 <!-- tocstop -->
 
+# Communication
+
+Events and commands are communicated over the WebSocket connection.
+
 # Events
 
 Events are reported from the host to the UI. They also include responses
